@@ -911,4 +911,16 @@ justify-content: center;
     .col_red{
         right: 60px;
     }
+    .content .cards{
+        flex-direction: column;
+    }
+    .content .card{
+        width: 100%;
+        justify-content: center;
+    }
+    .content .card .fonts{
+        font-size: 24px;
+        font-weight: 600;
+    }
+
 }
